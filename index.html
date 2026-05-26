@@ -1,0 +1,340 @@
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,sans-serif;font-size:11px;color:var(--color-text-primary)}
+.wrap{padding:0.5rem 0}
+.hdr{margin-bottom:8px}
+.hdr-title{font-weight:600;font-size:12px;color:var(--color-text-primary)}
+.hdr-sub{font-size:11px;color:var(--color-text-secondary);margin-top:2px}
+.legend{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px;font-size:11px}
+.lchip{padding:2px 8px;border-radius:3px;font-size:11px}
+.note-box{border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-md);padding:6px 10px;margin-bottom:10px;font-size:11px;color:var(--color-text-secondary);border-left:3px solid var(--color-border-secondary)}
+.tabs{display:flex;gap:4px;margin-bottom:6px;flex-wrap:wrap}
+.tab{padding:4px 10px;border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-md);cursor:pointer;font-size:11px;color:var(--color-text-secondary);background:var(--color-background-primary)}
+.tab.active{background:var(--color-text-primary);color:var(--color-background-primary);border-color:var(--color-text-primary)}
+.section{display:none}
+.section.active{display:block}
+table{width:100%;border-collapse:collapse;font-size:11px;table-layout:fixed}
+th,td{border:0.5px solid var(--color-border-tertiary);padding:4px 5px;vertical-align:top}
+th{background:var(--color-background-secondary);color:var(--color-text-secondary);font-weight:500;text-align:left}
+td{color:var(--color-text-primary)}
+.sec-row td{font-weight:600;background:var(--color-background-secondary);color:var(--color-text-primary);padding:5px 7px}
+.id{color:var(--color-text-secondary);white-space:nowrap}
+.ph1{background:#EBF4FC}
+.ph12{background:#E5F2EF}
+.ph2{background:#EAF0F8}
+.ph23{background:#EEF0FA}
+.ph3{background:#F0EEF9}
+.ph34{background:#F4EEF5}
+.ph4{background:#F9EEF0}
+.phall{background:var(--color-background-secondary)}
+.inp{color:#185FA5;font-weight:500}
+.total-row td{font-weight:600;background:var(--color-background-secondary)}
+.summ{margin-top:10px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.summ-card{border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-md);padding:7px 9px}
+.summ-title{font-weight:600;font-size:11px;margin-bottom:4px;color:var(--color-text-primary)}
+.summ-item{font-size:11px;color:var(--color-text-secondary);margin-bottom:2px}
+</style>
+
+<div class="wrap">
+<div class="hdr">
+  <div class="hdr-title">Full Application Budget Framework — SEA DREAM 4 Health (DREAM4HEALTH)</div>
+  <div class="hdr-sub">USD 6,000,000 target ceiling · 60 months · 6 partner institutions · Aligned to SEA DREAM Cost Eligibility Guide categories · All figures are placeholders [ ] for finance office completion</div>
+</div>
+
+<div class="note-box">
+  <strong>For the finance office:</strong> Enter figures in USD. All amounts are direct costs before overhead. Overhead (max 20% of direct costs) is calculated separately in Category J. Phase column indicates primary activity period; costs may be claimed in adjacent years where activities overlap. Partner column indicates the sub-award recipient institution responsible for claiming each line. Hub = UPM Malaysia. Collaborator costs for ROK (Seoul National University) must be clearly limited, activity-based, and not represent a full research team per SEA DREAM Cost Eligibility Guide §1.5.
+</div>
+
+<div class="tabs" id="tabs">
+  <div class="tab active" onclick="show('A')">A · Staff</div>
+  <div class="tab" onclick="show('B')">B · Travel</div>
+  <div class="tab" onclick="show('C')">C · Materials</div>
+  <div class="tab" onclick="show('D')">D · Equipment</div>
+  <div class="tab" onclick="show('E')">E · Training</div>
+  <div class="tab" onclick="show('F')">F · Direct Research</div>
+  <div class="tab" onclick="show('G')">G · Outreach</div>
+  <div class="tab" onclick="show('H')">H · Other Costs</div>
+  <div class="tab" onclick="show('J')">J · Overheads</div>
+  <div class="tab" onclick="show('summary')">Summary</div>
+</div>
+
+<!-- SECTION A: STAFF -->
+<div class="section active" id="sec-A">
+<table>
+<colgroup><col style="width:6%"><col style="width:26%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:10%"><col style="width:10%"></colgroup>
+<thead><tr><th>ID</th><th>Role · Description</th><th>Partner</th><th>Phase</th><th>Y1 USD</th><th>Y2 USD</th><th>Y3 USD</th><th>Y4 USD</th><th>Y5 USD</th><th>Total USD</th></tr></thead>
+<tbody>
+<tr class="sec-row"><td colspan="10" style="border-left:3px solid #185FA5">A1 · HUB — Universiti Putra Malaysia (UPM)</td></tr>
+<tr class="ph1"><td class="id">A1.1</td><td>Principal Investigator — Prof. Dr. Boon-How Chew (% FTE to be confirmed; salary + employer contributions + EPF + SOCSO)</td><td>Hub/UPM</td><td>1–4</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="ph1"><td class="id">A1.2</td><td>Deputy Principal Investigator — Dr. Lau Hung Chiun (% FTE; salary + employer contributions)</td><td>Hub/UPM</td><td>1–4</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="phall"><td class="id">A1.3</td><td>Consortium Project Manager — 1.0 FTE × 60 months (experienced research manager; Hub-based; oversees reporting, finance tracking, partner coordination)</td><td>Hub/UPM</td><td>1–4</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="ph1"><td class="id">A1.4</td><td>Medical Librarian — 0.5 FTE × 12 months (Phase 1 Strand 1A database searches, reference management; UPM FMHS Library)</td><td>Hub/UPM</td><td>1</td><td class="inp">[ ]</td><td>—</td><td>—</td><td>—</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="ph12"><td class="id">A1.5</td><td>Biostatistician / Epidemiologist — 1.0 FTE × 36 months (Phase 1–2 harmonisation, TRIPOD models, Phase 3 sample size, RCT analysis; Hub-based)</td><td>Hub/UPM</td><td>1–3</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td>—</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="ph3"><td class="id">A1.6</td><td>Trial Manager — 1.0 FTE × 30 months (Phase 3 RCT; oversight of recruitment, randomisation, fidelity monitoring, adverse event reporting)</td><td>Hub/UPM</td><td>3</td><td>—</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="phall"><td class="id">A1.7</td><td>Postdoctoral Research Fellow × 2 — 1.0 FTE each × 60 months (one: Phase 1–2 research quality and XAI; one: Phase 3–4 intervention and policy)</td><td>Hub/UPM</td><td>1–4</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="phall"><td class="id">A1.8</td><td>PhD Candidate × 3 — stipend + tuition fees × 48 months each (one: research quality/REALQUAMI; one: XAI/epidemiology; one: digital intervention/RCT)</td><td>Hub/UPM</td><td>1–4</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="phall"><td class="id">A1.9</td><td>Research Assistant × 2 — 1.0 FTE each × 60 months (data management, participant coordination, ethics submissions, administrative support)</td><td>Hub/UPM</td><td>1–4</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="ph4"><td class="id">A1.10</td><td>RQRA Secretariat Coordinator — 1.0 FTE × 18 months (Phase 4; RQRA establishment, repository management, symposium planning, M43–60)</td><td>Hub/UPM</td><td>4</td><td>—</td><td>—</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="sec-row"><td colspan="10" style="border-left:3px solid #3AB58F">A2 · SINGAPORE — SingHealth Polyclinics</td></tr>
+<tr class="phall"><td class="id">A2.1</td><td>Country Co-PI — Singapore (% FTE; salary contribution proportionate to research leadership of Track A longitudinal modelling and Phase 3 AI governance)</td><td>Singapore</td><td>2–4</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="ph23"><td class="id">A2.2</td><td>Research Coordinator (Clinical) — 1.0 FTE × 36 months (Phase 2–3: data access coordination, ethics liaison, Phase 3 RCT site management)</td><td>Singapore</td><td>2–3</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="ph2"><td class="id">A2.3</td><td>Data Scientist / Biostatistician — 0.5 FTE × 24 months (Phase 2: Track A XAI pipeline development, SHAP implementation, model validation)</td><td>Singapore</td><td>2</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td>—</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="sec-row"><td colspan="10" style="border-left:3px solid #0F6E56">A3 · INDONESIA — Universitas Indonesia</td></tr>
+<tr class="phall"><td class="id">A3.1</td><td>Country Co-PI — Prof. Dr. Indah S. Widyahening (% FTE; leads Phase 1 Strand 1A coordination across AMS; Phase 2 Indonesian modelling; Phase 3 pilot RCT site lead)</td><td>Indonesia</td><td>1–4</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="phall"><td class="id">A3.2</td><td>Postdoctoral Research Fellow — 1.0 FTE × 48 months (Phase 1–3: reviewer training coordination, country quality assessment, pilot RCT coordination)</td><td>Indonesia</td><td>1–3</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="phall"><td class="id">A3.3</td><td>Research Assistant × 2 — 1.0 FTE each × 48 months (data extraction screening, pilot/definitive RCT recruitment, participant follow-up)</td><td>Indonesia</td><td>1–4</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="ph1"><td class="id">A3.4</td><td>PhD Candidate × 1 — stipend + fees × 42 months (Phase 1–2: REALQUAMI Indonesia extension; Track A country-specific analysis)</td><td>Indonesia</td><td>1–2</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td>—</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="sec-row"><td colspan="10" style="border-left:3px solid #8B4FAF">A4 · MYANMAR — Partner Institution</td></tr>
+<tr class="phall"><td class="id">A4.1</td><td>Country Partner Lead — Myanmar (% FTE; Phase 1 digital readiness; Track B registry establishment; Phase 3 co-design and LEAB coordination)</td><td>Myanmar</td><td>1–4</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="ph2"><td class="id">A4.2</td><td>Registry Data Coordinator × 2 — 1.0 FTE each × 36 months (Track B REDCap data entry, quality monitoring, registry operations at 2 clinical sites)</td><td>Myanmar</td><td>2–3</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="phall"><td class="id">A4.3</td><td>Research Assistant × 1 — 1.0 FTE × 48 months (Phase 1 reviewer training; LEAB coordination; cultural adaptation; local ethics liaison)</td><td>Myanmar</td><td>1–4</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="sec-row"><td colspan="10" style="border-left:3px solid #C0483A">A5 · PHILIPPINES — Partner Institution</td></tr>
+<tr class="phall"><td class="id">A5.1</td><td>Country Partner Lead — Philippines / Dr. Apostol (% FTE; Phase 1 digital readiness; Track B registry; Phase 3 pilot and definitive RCT site lead)</td><td>Philippines</td><td>1–4</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="ph2"><td class="id">A5.2</td><td>Registry Data Coordinator × 2 — 1.0 FTE each × 36 months (Track B REDCap data entry, quality monitoring, registry operations at 2 clinical sites)</td><td>Philippines</td><td>2–3</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="phall"><td class="id">A5.3</td><td>Research Assistant × 2 — 1.0 FTE each × 48 months (Phase 1–3: literature review, LEAB coordination, participant recruitment and follow-up, ethics liaison)</td><td>Philippines</td><td>1–4</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="sec-row"><td colspan="10" style="border-left:3px solid #2C5FA5">A6 · ROK COLLABORATOR — Seoul National University (Prof. Sang Min Park)</td></tr>
+<tr class="ph2"><td class="id">A6.1</td><td>AI/XAI Lead — technical staff salary support × 24 months (Phase 2 only; XGBoost/SHAP pipeline development, model validation, Track A analytical support; limited activity-based per §1.5)</td><td>ROK/SNU</td><td>2</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td>—</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="ph2"><td class="id">A6.2</td><td>Postdoctoral Researcher (ROK) — 0.5 FTE × 18 months (AI pipeline support, SHAP visualisation outputs, model card preparation)</td><td>ROK/SNU</td><td>2</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td>—</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="total-row"><td colspan="4">SECTION A TOTAL — STAFF COSTS</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr><td colspan="10" style="color:var(--color-text-secondary);font-size:11px;padding:4px 5px">Benchmark: Staff costs typically represent 50–60% of total direct budget. For USD 6M total, staff direct costs target range: USD 2.5M–3.2M. Confirm that ROK collaborator costs are clearly activity-based and proportionate per Cost Eligibility Guide §1.5.</td></tr>
+</tbody>
+</table>
+</div>
+
+<!-- SECTION B: TRAVEL -->
+<div class="section" id="sec-B">
+<table>
+<colgroup><col style="width:6%"><col style="width:28%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:10%"></colgroup>
+<thead><tr><th>ID</th><th>Item · Description</th><th>Partner</th><th>Phase</th><th>Y1</th><th>Y2</th><th>Y3</th><th>Y4</th><th>Y5</th><th>Total USD</th></tr></thead>
+<tbody>
+<tr class="sec-row"><td colspan="10" style="border-left:3px solid #185FA5">B1 · Consortium Research Meetings and Governance</td></tr>
+<tr class="phall"><td class="id">B1.1</td><td>Annual Consortium Symposium — hybrid in-person/virtual × 5 events; airfare + per diem for in-person delegates; venue at rotating AMS sites (estimate 30 attendees × 5 events)</td><td>All partners</td><td>1–4</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="phall"><td class="id">B1.2</td><td>Steering Committee meetings — 20 quarterly meetings over 60 months; virtual (no travel cost) + 2 in-person annual meetings; airfare + per diem for PI, Deputy PI, and country leads</td><td>Hub + Co-PIs</td><td>1–4</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="phall"><td class="id">B1.3</td><td>Scientific Advisory Board meetings — semi-annual × 5 years; airfare + per diem for SAB members (2 meetings per year, estimated 5 SAB members requiring travel)</td><td>Hub/UPM</td><td>1–4</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="sec-row"><td colspan="10" style="border-left:3px solid #0F6E56">B2 · Phase-Specific Research Travel</td></tr>
+<tr class="ph1"><td class="id">B2.1</td><td>Phase 1 — Site verification visits for digital readiness assessment (Hub team to Myanmar and Philippines; estimated 2 visits per LMIC site); or virtual if assessment completed remotely</td><td>Hub/UPM</td><td>1</td><td class="inp">[ ]</td><td>—</td><td>—</td><td>—</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="ph2"><td class="id">B2.2</td><td>Phase 2 — Track A data access site visits (Malaysia, Singapore, Indonesia teams; meetings with data custodians, ethics boards, data governance committees)</td><td>Hub, SG, ID</td><td>2</td><td>—</td><td class="inp">[ ]</td><td>—</td><td>—</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="ph2"><td class="id">B2.3</td><td>Phase 2 — ROK Hub reciprocal visits for XAI analytical collaboration (Hub to Seoul; ROK to KL; estimated 2 visits each direction per year for 2 years)</td><td>Hub + ROK</td><td>2</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td>—</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="ph3"><td class="id">B2.4</td><td>Phase 3 — LEAB co-design workshop travel (LEAB member attendance stipend and local transport; per-workshop costs × 2 workshops × 5 AMS)</td><td>All partners</td><td>3</td><td>—</td><td>—</td><td class="inp">[ ]</td><td>—</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="ph3"><td class="id">B2.5</td><td>Phase 3 — Trial Management Group monitoring visits to RCT sites (Hub Trial Manager to Philippines, Indonesia, Myanmar; estimated 2 visits per site per year for 2 years)</td><td>Hub/UPM</td><td>3</td><td>—</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="ph4"><td class="id">B2.6</td><td>Phase 4 — RCC institutionalisation support visits (Hub to Myanmar and Philippines; 1 in-person or virtual visit per LMIC site at M50)</td><td>Hub/UPM</td><td>4</td><td>—</td><td>—</td><td>—</td><td class="inp">[ ]</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="ph4"><td class="id">B2.7</td><td>Phase 4 — RQRA founding symposium and ASEAN Secretariat policy presentation travel (PI, 2 Co-PIs, 1 LEAB representative; economy class + per diem)</td><td>Hub + Co-PIs</td><td>4</td><td>—</td><td>—</td><td>—</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="sec-row"><td colspan="10" style="border-left:3px solid #993C1D">B3 · Conference Attendance and Dissemination Travel</td></tr>
+<tr class="phall"><td class="id">B3.1</td><td>International conference attendance — staff and postdocs; estimated 3 conferences per year (IDF, WONCA, Wellcome/SEA DREAM events, regional health systems conferences); economy class + per diem; priority to LMIC presenters</td><td>All partners</td><td>1–4</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="phall"><td class="id">B3.2</td><td>Regional conference attendance — country-level health research forums, national diabetes society annual meetings; each country team × 1 event per year</td><td>All partners</td><td>1–4</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="phall"><td class="id">B3.3</td><td>Caring responsibility and accessibility travel costs — childcare, additional travel support for staff with caring responsibilities attending meetings or conferences (budgeted per SEA DREAM Cost Eligibility Guide §2.2)</td><td>All partners</td><td>1–4</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="total-row"><td colspan="4">SECTION B TOTAL — TRAVEL AND SUBSISTENCE</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr><td colspan="10" style="color:var(--color-text-secondary);font-size:11px;padding:4px 5px">Benchmark: Travel typically 8–12% of direct budget. For USD 6M total, target range USD 400K–600K. Business class ineligible. Carbon offset for low-carbon alternatives is eligible and encouraged per SEA DREAM guidance.</td></tr>
+</tbody>
+</table>
+</div>
+
+<!-- SECTION C: MATERIALS -->
+<div class="section" id="sec-C">
+<table>
+<colgroup><col style="width:6%"><col style="width:30%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"></colgroup>
+<thead><tr><th>ID</th><th>Item · Description</th><th>Partner</th><th>Phase</th><th>Y1</th><th>Y2</th><th>Y3</th><th>Y4</th><th>Y5</th><th>Total USD</th></tr></thead>
+<tbody>
+<tr class="sec-row"><td colspan="10" style="border-left:3px solid #185FA5">C1 · Phase 1 — Research Landscape Audit Consumables</td></tr>
+<tr class="ph1"><td class="id">C1.1</td><td>Reference management software licences — Endnote or Zotero institutional licences × 5 AMS sites × 12 months (Phase 1 systematic review management)</td><td>All partners</td><td>1</td><td class="inp">[ ]</td><td>—</td><td>—</td><td>—</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="ph1"><td class="id">C1.2</td><td>Full-text article retrieval and translation costs — non-English publications identified in ASEAN databases; professional translation of key articles (Burmese, Tagalog, Bahasa); estimated 50–100 articles</td><td>Hub/UPM</td><td>1</td><td class="inp">[ ]</td><td>—</td><td>—</td><td>—</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="ph1"><td class="id">C1.3</td><td>Statistical software licences — STATA and MLwiN (per REALQUAMI protocol); Hub biostatistician; licence renewal across grant period</td><td>Hub/UPM</td><td>1–4</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="sec-row"><td colspan="10" style="border-left:3px solid #0F6E56">C2 · Phase 2 — Track B Registry Consumables</td></tr>
+<tr class="ph2"><td class="id">C2.1</td><td>Participant questionnaire printing and administration materials — DDS-17, PAID-5, PHQ-9, GAD-7 forms (paper backup for registry pilot); 2 sites × 2 LMIC countries × estimated 250 forms per site</td><td>Myanmar, PHL</td><td>2</td><td>—</td><td class="inp">[ ]</td><td>—</td><td>—</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="ph2"><td class="id">C2.2</td><td>Secure data storage media — encrypted external drives, USB hardware keys for offline data backup at Track B sites (4 sites × 2 units each)</td><td>Myanmar, PHL</td><td>2</td><td>—</td><td class="inp">[ ]</td><td>—</td><td>—</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="sec-row"><td colspan="10" style="border-left:3px solid #534AB7">C3 · Phase 3 — RCT Consumables and Participant Materials</td></tr>
+<tr class="ph3"><td class="id">C3.1</td><td>Participant information sheets and informed consent forms — SPIRIT-compliant; locally translated and print-ready; estimated 400 participants × 5 AMS; English + 4 ASEAN languages</td><td>All partners</td><td>3</td><td>—</td><td>—</td><td class="inp">[ ]</td><td>—</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="ph3"><td class="id">C3.2</td><td>Control arm psychoeducational information leaflets — written material on diabetes emotional distress; locally translated; estimated 200 control participants × 5 AMS × 2 languages per site</td><td>All partners</td><td>3</td><td>—</td><td>—</td><td class="inp">[ ]</td><td>—</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="ph3"><td class="id">C3.3</td><td>Randomisation service — Sealed Envelope or equivalent web-based centralised randomisation system; set-up and per-use fees for pilot and definitive RCT</td><td>Hub/UPM</td><td>3</td><td>—</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="ph3"><td class="id">C3.4</td><td>HbA1c and laboratory tests — routine clinical records used where available; top-up laboratory costs for participants at sites without routine HbA1c in records; estimated cost per participant to be confirmed with site labs</td><td>All RCT sites</td><td>3</td><td>—</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="ph3"><td class="id">C3.5</td><td>Participant travel reimbursement — baseline and follow-up clinic visits; economy local transport only; estimated 400 participants × 3 visits × local transport rate per country</td><td>All RCT sites</td><td>3</td><td>—</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="total-row"><td colspan="4">SECTION C TOTAL — MATERIALS AND CONSUMABLES</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+</tbody>
+</table>
+</div>
+
+<!-- SECTION D: EQUIPMENT -->
+<div class="section" id="sec-D">
+<table>
+<colgroup><col style="width:6%"><col style="width:30%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"></colgroup>
+<thead><tr><th>ID</th><th>Item · Description</th><th>Partner</th><th>Phase</th><th>Y1</th><th>Y2</th><th>Y3</th><th>Y4</th><th>Y5</th><th>Total USD</th></tr></thead>
+<tbody>
+<tr class="sec-row"><td colspan="10" style="border-left:3px solid #0F6E56">D1 · Track B Digital Registry Infrastructure (LMIC Sites)</td></tr>
+<tr class="ph2"><td class="id">D1.1</td><td>REDCap server hardware — local server units for Myanmar (2 sites) and Philippines (2 sites); includes UPS battery backup; rack-mounted or tower server; procurement via Hub to ensure specification compliance (LMIC infrastructure investment)</td><td>Myanmar, PHL</td><td>2</td><td>—</td><td class="inp">[ ]</td><td>—</td><td>—</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="ph2"><td class="id">D1.2</td><td>Laptop computers for data entry — 2 per LMIC registry site (4 sites total); ruggedised where appropriate; includes peripherals (keyboard, mouse, protective case)</td><td>Myanmar, PHL</td><td>2</td><td>—</td><td class="inp">[ ]</td><td>—</td><td>—</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="ph2"><td class="id">D1.3</td><td>Internet connectivity upgrade — secure dedicated internet line installation and 24-month subscription at Myanmar sites (Philippines connectivity assumed adequate from Phase 1 assessment; revise if readiness assessment reveals otherwise)</td><td>Myanmar</td><td>2</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td>—</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="ph2"><td class="id">D1.4</td><td>REDCap software configuration and cybersecurity — HIPAA-compliant REDCap installation; SSL certificate; initial cybersecurity audit; annual maintenance × 3 years (Hub IT team lead configuration; LMIC sites locally maintained post-setup)</td><td>Hub + LMIC</td><td>2–4</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="sec-row"><td colspan="10" style="border-left:3px solid #534AB7">D2 · Computing and Digital Platform Infrastructure (Hub)</td></tr>
+<tr class="ph2"><td class="id">D2.1</td><td>Cloud computing credits — secure consortium cloud environment for Track A dataset storage and analysis (e.g., Microsoft Azure or AWS Government; GDPR-equivalent data residency; proportionate to dataset size); annual cost × 3 years</td><td>Hub/UPM</td><td>2–3</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="ph3"><td class="id">D2.2</td><td>AI e-learning platform development and hosting — multilingual LMS (Moodle or equivalent); ASEAN language localisation; AI companion integration module; hosting for 60 months; developed by professional vendor + Hub IT oversight</td><td>Hub/UPM</td><td>3–4</td><td>—</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="ph3"><td class="id">D2.3</td><td>Digital VEMOFIT app development and maintenance — professional mobile app development vendor (iOS + Android); DoTTI iterative development; alpha/beta testing support; first-year maintenance; cybersecurity licence</td><td>Hub/UPM, SG</td><td>3</td><td>—</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="ph3"><td class="id">D2.4</td><td>AI companion development (generative AI API licence and integration) — API usage costs (Google AI or equivalent) × 24 months; safety audit tools; red-teaming protocol implementation</td><td>Hub/UPM, SG</td><td>3</td><td>—</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="ph2"><td class="id">D2.5</td><td>High-performance computing access — GPU cluster access for XAI/ML model training (ROK-linked or ASEAN cloud HPC); per-hour usage costs × 12 months of active ML development</td><td>ROK/Hub</td><td>2</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td>—</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="sec-row"><td colspan="10" style="border-left:3px solid #993C1D">D3 · Equipment Maintenance</td></tr>
+<tr class="phall"><td class="id">D3.1</td><td>Annual IT maintenance and support contract — server maintenance (LMIC sites); laptop servicing; software licence renewals; Hub IT support allocation; budgeted as annual maintenance cost across all sites</td><td>All partners</td><td>2–4</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="total-row"><td colspan="4">SECTION D TOTAL — EQUIPMENT AND DIGITAL INFRASTRUCTURE</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr><td colspan="10" style="color:var(--color-text-secondary);font-size:11px;padding:4px 5px">Note: Equipment depreciation costs are ineligible per SEA DREAM Cost Eligibility Guide §4.1. Only purchase price or rental is eligible. Confirm UPM institutional IT procurement policy before finalising figures for D2.2 and D2.3.</td></tr>
+</tbody>
+</table>
+</div>
+
+<!-- SECTION E: TRAINING -->
+<div class="section" id="sec-E">
+<table>
+<colgroup><col style="width:6%"><col style="width:30%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"></colgroup>
+<thead><tr><th>ID</th><th>Item · Description</th><th>Partner</th><th>Phase</th><th>Y1</th><th>Y2</th><th>Y3</th><th>Y4</th><th>Y5</th><th>Total USD</th></tr></thead>
+<tbody>
+<tr class="sec-row"><td colspan="10" style="border-left:3px solid #185FA5">E1 · Consortium Research Capacity Training</td></tr>
+<tr class="ph1"><td class="id">E1.1</td><td>RECRUS reviewer training workshops — in-country delivery at each of 5 active AMS; facilitator costs; training materials printing; venue; catering; estimated 2-day workshop × 5 sites (Phase 1, M2–4)</td><td>All partners</td><td>1</td><td class="inp">[ ]</td><td>—</td><td>—</td><td>—</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="ph2"><td class="id">E1.2</td><td>Track B Technical Training Programme — REDCap and data governance training; in-country delivery at Myanmar and Philippines (4 sites); 3-day training × 4 sites; facilitator from Hub + local co-facilitator</td><td>Myanmar, PHL</td><td>2</td><td>—</td><td class="inp">[ ]</td><td>—</td><td>—</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="ph3"><td class="id">E1.3</td><td>RCT site investigator training — GCP-compliant trial conduct training; digital platform and protocol orientation; 2-day training × 5 AMS sites; external GCP trainer + consortium facilitators</td><td>All partners</td><td>3</td><td>—</td><td>—</td><td class="inp">[ ]</td><td>—</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="ph3"><td class="id">E1.4</td><td>LEAB facilitator training — structured facilitation and ethics training for LEAB workshop leads at each AMS (1-day training × 5 sites); ensures LEAB co-design workshops are professionally and ethically facilitated</td><td>All partners</td><td>3</td><td>—</td><td>—</td><td class="inp">[ ]</td><td>—</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="phall"><td class="id">E1.5</td><td>Short-course continuing professional development — clinical epidemiology, implementation science, AI governance, grant writing; budgeted per postdoctoral fellow and PhD candidate (2 short courses per person per year × team)</td><td>All partners</td><td>1–4</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="sec-row"><td colspan="10" style="border-left:3px solid #993C1D">E2 · Research Degree Costs (PhD)</td></tr>
+<tr class="phall"><td class="id">E2.1</td><td>PhD tuition fees — 3 PhD candidates at UPM; 1 at UI; total 4 PhD students × fees per annum × 4 years; per UPM and UI fee schedules (confirm whether international or domestic fee rate applies for each candidate)</td><td>Hub/UPM, ID</td><td>1–4</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="total-row"><td colspan="4">SECTION E TOTAL — TRAINING AND DEVELOPMENT</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+</tbody>
+</table>
+</div>
+
+<!-- SECTION F: DIRECT RESEARCH -->
+<div class="section" id="sec-F">
+<table>
+<colgroup><col style="width:6%"><col style="width:30%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"></colgroup>
+<thead><tr><th>ID</th><th>Item · Description</th><th>Partner</th><th>Phase</th><th>Y1</th><th>Y2</th><th>Y3</th><th>Y4</th><th>Y5</th><th>Total USD</th></tr></thead>
+<tbody>
+<tr class="sec-row"><td colspan="10" style="border-left:3px solid #185FA5">F1 · Clinical Research and Epidemiological Costs</td></tr>
+<tr class="ph1"><td class="id">F1.1</td><td>Ethics review fees — national ethics committee submission fees × 5 AMS × Phase 1–3 applications; LMIC ethics fees may be claimed where organisation is LMIC-based per Cost Eligibility Guide §6.7; Hub ethics fees ineligible (Malaysian HIC)</td><td>Myanmar, PHL, ID</td><td>1–3</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td>—</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="ph2"><td class="id">F1.2</td><td>Data access agreement legal review — institutional legal counsel review of data access agreements for Track A datasets (national registries, SingHealth, Prolanis); each agreement reviewed in country of data custodian</td><td>Hub, SG, ID</td><td>2</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td>—</td><td>—</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="ph2"><td class="id">F1.3</td><td>Data management and sharing plan costs — data repository deposit fees (OSF, Zenodo, or disciplinary repository); data dictionary development; consortium cloud storage; FAIR data compliance audit</td><td>Hub/UPM</td><td>2–4</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="ph3"><td class="id">F1.4</td><td>Clinical trial insurance — participant indemnity insurance for pilot and definitive RCT; all 5 AMS sites; confirm with UPM legal office whether single policy covers all sites or per-site policies required</td><td>Hub/UPM</td><td>3</td><td>—</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="ph3"><td class="id">F1.5</td><td>Independent DSMC costs — Data and Safety Monitoring Committee; 3 independent members (statistician, clinical psychologist, primary care physician); honorarium × 10 semi-annual meetings over 3 years; meeting expenses</td><td>Hub/UPM</td><td>3</td><td>—</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="ph3"><td class="id">F1.6</td><td>SAB costs — Scientific Advisory Board; 5–6 international members; honorarium × 10 semi-annual meetings; video conferencing + 2 in-person meetings over 5 years; meeting expenses</td><td>Hub/UPM</td><td>1–4</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="ph3"><td class="id">F1.7</td><td>Digital VEMOFIT app beta testing participant fees — 10–15 participants × 5 AMS; modest participation honorarium for 2-week beta testing period + brief exit interview; not trial participants</td><td>All partners</td><td>3</td><td>—</td><td>—</td><td class="inp">[ ]</td><td>—</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="ph3"><td class="id">F1.8</td><td>ClinicalTrials.gov registration — pilot RCT (1 registration) + definitive RCT (1 registration); no fee for ClinicalTrials.gov itself; include ISRCTN registration fee if applicable for LMIC registries</td><td>Hub/UPM</td><td>3</td><td>—</td><td>—</td><td class="inp">[ ]</td><td>—</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="total-row"><td colspan="4">SECTION F TOTAL — DIRECT RESEARCH COSTS</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+</tbody>
+</table>
+</div>
+
+<!-- SECTION G: OUTREACH -->
+<div class="section" id="sec-G">
+<table>
+<colgroup><col style="width:6%"><col style="width:30%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"></colgroup>
+<thead><tr><th>ID</th><th>Item · Description</th><th>Partner</th><th>Phase</th><th>Y1</th><th>Y2</th><th>Y3</th><th>Y4</th><th>Y5</th><th>Total USD</th></tr></thead>
+<tbody>
+<tr class="sec-row"><td colspan="10" style="border-left:3px solid #534AB7">G1 · Open Access Publication Costs</td></tr>
+<tr class="phall"><td class="id">G1.1</td><td>Article Processing Charges (APCs) — peer-reviewed open-access publications; target ≥15 consortium publications over 60 months; estimated APC range USD 1,500–3,500 per article depending on journal; priority to journals with APC waivers for LMIC-corresponding authors</td><td>All partners</td><td>1–4</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="phall"><td class="id">G1.2</td><td>PROSPERO registration and OSF repository costs — PROSPERO registration is free; OSF storage and DOI minting for open data and protocols; estimated institutional OSF account costs per annum</td><td>Hub/UPM</td><td>1–4</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="sec-row"><td colspan="10" style="border-left:3px solid #993C1D">G2 · Policy Engagement and Knowledge Translation</td></tr>
+<tr class="ph4"><td class="id">G2.1</td><td>Policy brief design and printing — professional graphic design + printing for 6 policy briefs (5 AMS + ASEAN Secretariat); bilingual (English + local language); print run per brief estimated 200 copies for Ministry distribution</td><td>All partners</td><td>4</td><td>—</td><td>—</td><td>—</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="ph4"><td class="id">G2.2</td><td>Policy dialogue workshop costs — venue hire, catering, simultaneous interpretation, materials; 5 in-country workshops × 5 AMS (M56–59); estimated 30–50 attendees per workshop</td><td>All partners</td><td>4</td><td>—</td><td>—</td><td>—</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="ph4"><td class="id">G2.3</td><td>RQRA founding symposium — 2-day hybrid event at UPM (M56); venue hire, AV equipment, catering, virtual streaming platform, event management; estimated 80–120 in-person attendees</td><td>Hub/UPM</td><td>4</td><td>—</td><td>—</td><td>—</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="phall"><td class="id">G2.4</td><td>LEAB participation stipends — per-session honorarium for LEAB members (Phase 2 driver review, Phase 3 co-design workshops, Phase 4 policy workshops); 8 members × 5 AMS × estimated 6 sessions per member over project</td><td>All partners</td><td>2–4</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="phall"><td class="id">G2.5</td><td>Website and digital communications — consortium website development and hosting; social media management; monthly e-newsletter to ASEAN researcher network; multi-language accessible summaries of outputs</td><td>Hub/UPM</td><td>1–4</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="total-row"><td colspan="4">SECTION G TOTAL — OUTREACH AND DISSEMINATION</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+</tbody>
+</table>
+</div>
+
+<!-- SECTION H: OTHER COSTS -->
+<div class="section" id="sec-H">
+<table>
+<colgroup><col style="width:6%"><col style="width:30%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"></colgroup>
+<thead><tr><th>ID</th><th>Item · Description</th><th>Partner</th><th>Phase</th><th>Y1</th><th>Y2</th><th>Y3</th><th>Y4</th><th>Y5</th><th>Total USD</th></tr></thead>
+<tbody>
+<tr class="sec-row"><td colspan="10" style="border-left:3px solid #185FA5">H1 · Consortium Governance and Management</td></tr>
+<tr class="phall"><td class="id">H1.1</td><td>Consortium legal agreements — data governance framework drafting (legal counsel), consortium agreement, IP agreement, data sharing agreements × 6 partner institutions; one-time legal review cost (M1–6)</td><td>Hub/UPM</td><td>1</td><td class="inp">[ ]</td><td>—</td><td>—</td><td>—</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="phall"><td class="id">H1.2</td><td>Monitoring and evaluation activities — annual external MEL review (independent evaluator, 3 days per year × 5 years); risk register management; Learning Log production; annual report preparation</td><td>Hub/UPM</td><td>1–4</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="phall"><td class="id">H1.3</td><td>Communication tools — Zoom institutional licence (Hub; shared with all partners); project management software (Asana or equivalent); secure file-sharing platform; encrypted consortium email system; annual subscription × 5 years</td><td>Hub/UPM</td><td>1–4</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="ph4"><td class="id">H1.4</td><td>RQRA establishment costs — legal registration of RQRA as a formal regional body (if applicable under Malaysian or host country law); charter legal review; first-year secretariat operating costs (stationery, banking, administrative); financial sustainability plan preparation (independent financial advisor)</td><td>Hub/UPM</td><td>4</td><td>—</td><td>—</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="ph4"><td class="id">H1.5</td><td>RCC Institutionalisation Pack production — design, print, and digital distribution of standardised pack for 5 RCC sites; translation into 4 ASEAN languages; consultation meeting facilitation costs</td><td>Hub/UPM</td><td>4</td><td>—</td><td>—</td><td>—</td><td class="inp">[ ]</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="phall"><td class="id">H1.6</td><td>Recruitment and advertising costs — staff recruitment advertising (Hub and partner institutions; online platforms, university job boards); recruitment agency fees where permitted under institutional policy</td><td>All partners</td><td>1</td><td class="inp">[ ]</td><td>—</td><td>—</td><td>—</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="total-row"><td colspan="4">SECTION H TOTAL — OTHER COSTS</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+</tbody>
+</table>
+</div>
+
+<!-- SECTION J: OVERHEADS -->
+<div class="section" id="sec-J">
+<table>
+<colgroup><col style="width:6%"><col style="width:32%"><col style="width:10%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:4%"></colgroup>
+<thead><tr><th>ID</th><th>Item · Description</th><th>Partner</th><th>Phase</th><th>Y1</th><th>Y2</th><th>Y3</th><th>Y4</th><th>Y5</th><th>Total</th></tr></thead>
+<tbody>
+<tr class="sec-row"><td colspan="10" style="border-left:3px solid #185FA5">J1 · Institutional Overheads (maximum 20% of total direct costs per Cost Eligibility Guide §10)</td></tr>
+<tr class="phall"><td class="id">J1.1</td><td>UPM institutional overhead — estates, utilities, IT, library, and institutional support services proportionate to grant activities; calculated at validated UPM overhead rate (provide Finance Director letter confirming externally validated rate or breakdown)</td><td>Hub/UPM</td><td>1–4</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="phall"><td class="id">J1.2</td><td>SingHealth institutional overhead — proportionate to SingHealth direct costs claimed; provide SingHealth Finance Director letter with validated overhead rate</td><td>Singapore</td><td>2–4</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="phall"><td class="id">J1.3</td><td>Universitas Indonesia institutional overhead — proportionate to UI direct costs; provide Finance Director letter; UI is a public university eligible for overhead claim per Cost Eligibility Guide §10</td><td>Indonesia</td><td>1–4</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="phall"><td class="id">J1.4</td><td>Myanmar partner institution overhead — proportionate to Myanmar direct costs; provide Finance Director letter with breakdown (externally validated rate unlikely — provide cost breakdown instead per §10)</td><td>Myanmar</td><td>1–4</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="phall"><td class="id">J1.5</td><td>Philippines partner institution overhead — proportionate to Philippines direct costs; provide Finance Director letter; same approach as J1.4 if no externally validated rate available</td><td>Philippines</td><td>1–4</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr class="phall"><td class="id">J1.6</td><td>ROK (SNU) overhead — proportionate to ROK collaborator direct costs only (A6.1–A6.2 + ROK travel); limited activity-based costs per §1.5; overhead claimed proportionately; provide SNU Finance Director letter</td><td>ROK/SNU</td><td>2</td><td>—</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td>—</td><td>—</td><td class="inp">[ ]</td></tr>
+<tr class="total-row"><td colspan="4">SECTION J TOTAL — OVERHEADS (must not exceed 20% of total direct costs A+B+C+D+E+F+G+H)</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td></tr>
+<tr><td colspan="10" style="color:var(--color-text-secondary);font-size:11px;padding:4px 5px">CRITICAL: Every institution claiming overheads must provide a Finance Director letter. UPM must confirm whether its overhead rate is externally validated (e.g., by MOHE audit). If not validated, a breakdown of estates, utilities, IT, and support costs must be attached. Costs already charged as direct costs (e.g., A1.3 Project Manager) cannot also be claimed in overheads.</td></tr>
+</tbody>
+</table>
+</div>
+
+<!-- SUMMARY -->
+<div class="section" id="sec-summary">
+<table>
+<colgroup><col style="width:30%"><col style="width:10%"><col style="width:10%"><col style="width:10%"><col style="width:10%"><col style="width:10%"><col style="width:10%"><col style="width:10%"></colgroup>
+<thead><tr><th>Cost Category</th><th>Y1 USD</th><th>Y2 USD</th><th>Y3 USD</th><th>Y4 USD</th><th>Y5 USD</th><th>Total USD</th><th>% of Total</th></tr></thead>
+<tbody>
+<tr><td>A · Staff Costs</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">Target 50–60%</td></tr>
+<tr><td>B · Travel and Subsistence</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">Target 8–12%</td></tr>
+<tr><td>C · Materials and Consumables</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">Target 3–6%</td></tr>
+<tr><td>D · Equipment and Digital Infrastructure</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">Target 8–12%</td></tr>
+<tr><td>E · Training and Development</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">Target 3–5%</td></tr>
+<tr><td>F · Direct Research Costs</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">Target 5–8%</td></tr>
+<tr><td>G · Outreach and Dissemination</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">Target 3–5%</td></tr>
+<tr><td>H · Other Costs</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">Target 2–4%</td></tr>
+<tr class="total-row"><td>TOTAL DIRECT COSTS (A–H)</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">100%</td></tr>
+<tr><td>J · Overheads (max 20% of A–H)</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">≤20%</td></tr>
+<tr style="font-weight:700;background:var(--color-background-secondary)"><td>GRAND TOTAL (A–H + J)</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td class="inp">[ ]</td><td style="color:#185FA5;font-weight:700">≤USD 6,000,000</td></tr>
+</tbody>
+</table>
+
+<div class="summ" style="margin-top:12px">
+<div class="summ-card" style="border-left:3px solid #185FA5">
+  <div class="summ-title">Partner sub-award allocation guide</div>
+  <div class="summ-item">Hub UPM (Malaysia): target ~38–42% of total</div>
+  <div class="summ-item">Singapore (SingHealth): target ~18–22%</div>
+  <div class="summ-item">Indonesia (UI): target ~14–16%</div>
+  <div class="summ-item">Myanmar: target ~8–10%</div>
+  <div class="summ-item">Philippines: target ~8–10%</div>
+  <div class="summ-item">ROK (SNU): target ~4–6% (collaborator; activity-based)</div>
+</div>
+<div class="summ-card" style="border-left:3px solid #0F6E56">
+  <div class="summ-title">Actions before finance office submission</div>
+  <div class="summ-item">① Confirm UPM externally validated overhead rate</div>
+  <div class="summ-item">② Obtain Finance Director letters from all 6 institutions</div>
+  <div class="summ-item">③ Confirm Myanmar partner institution name and bank details</div>
+  <div class="summ-item">④ Confirm PI % FTE and salary basis (per UPM HR)</div>
+  <div class="summ-item">⑤ Confirm ROK collaborator costs are within §1.5 limits</div>
+  <div class="summ-item">⑥ Apply local currency salary scales; convert to USD at date of submission rate</div>
+</div>
+<div class="summ-card" style="border-left:3px solid #993C1D">
+  <div class="summ-title">Key ineligible cost reminders</div>
+  <div class="summ-item">✗ Business class flights</div>
+  <div class="summ-item">✗ Equipment depreciation</div>
+  <div class="summ-item">✗ Participant indemnity insurance (except clinical trial)</div>
+  <div class="summ-item">✗ Costs duplicated between direct and overhead</div>
+  <div class="summ-item">✗ ROK costs establishing a full research team</div>
+  <div class="summ-item">✗ Taxes not itemised and justified</div>
+</div>
+</div>
+</div>
+
+<script>
+function show(id){
+  document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  const target = id==='summary'?'sec-summary':'sec-'+id;
+  document.getElementById(target).classList.add('active');
+  document.querySelectorAll('.tab').forEach(t=>{
+    if(t.textContent.startsWith(id)||t.textContent.includes('Summary')&&id==='summary')t.classList.add('active');
+  });
+}
+</script>
+</div>
